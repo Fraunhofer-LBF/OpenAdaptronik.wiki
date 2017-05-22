@@ -1,4 +1,4 @@
-Für die Inbetriebnahme und Programmierung werden Folgende IDE und Bibliotheken benötigt:
+Für die Inbetriebnahme und Programmierung werden folgende IDE und Bibliotheken benötigt:
 
 IDE:
 * [Ardunio IDE](https://www.arduino.cc/en/Main/Software)
