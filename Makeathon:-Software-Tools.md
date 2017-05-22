@@ -1,7 +1,8 @@
-Für die [Inbetriebnahme](https://github.com/Fraunhofer-LBF/OpenAdaptronik/wiki/Makeathon:-Inbetriebnahme-von-Sensor-und-Entwicklungsboard) und Programmierung von Board und Sensor werden folgende IDE und Bibliotheken benötigt:
+Für die Inbetriebnahme und Programmierung von Board und Sensor werden folgende IDE und Bibliotheken benötigt:
 
 IDE:
 * [Ardunio IDE](https://www.arduino.cc/en/Main/Software)
+
 
 Bibliotheken:
 * [Adafruit_LIS3DH](https://github.com/adafruit/Adafruit_LIS3DH)
