@@ -14,4 +14,4 @@ Zum Schutz der Elektronik gilt es ein wasserdichtes Gehäuse zu entwickeln, welc
 * Start/Stopp der Messung durch Tastendruck
 * Datenspeicherung auf microSD-Karte
 
-Für die Aufgabe werden erforderlichen [Hardwarekomponenten](https://github.com/Fraunhofer-LBF/OpenAdaptronik/wiki/Makeathon:-Hardware-Kit) zur Verfügung gestellt.
+Für die Aufgabe werden erforderlichen [Hardwarekomponenten](https://github.com/Fraunhofer-LBF/OpenAdaptronik/wiki/Makeathon:-Hardware-Kit) und [Software-Tools](https://github.com/Fraunhofer-LBF/OpenAdaptronik/wiki/Makeathon:-Software-Tools) zur Verfügung gestellt.
